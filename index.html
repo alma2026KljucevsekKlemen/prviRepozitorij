@@ -1,1 +1,44 @@
-<h1> Github </h1>
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>Git in GitHub</title>
+</head>
+<body>
+    <h1>Git in GitHub</h1>
+    <p>Vaja 4 – naloga 2, Računalništvo v oblaku in mobilne rešitve</p>
+
+    <h2>Kaj je Git?</h2>
+    <p>Git je sistem za nadzor različic. Shranjuje zgodovino sprememb datotek,
+       da se lahko vrnemo na prejšnje stanje in delamo v ekipi.</p>
+
+    <h2>Kaj je GitHub?</h2>
+    <p>GitHub je spletna storitev, kjer hranimo Git repozitorije v oblaku
+       in sodelujemo z drugimi (Issue, Pull Request, Fork).</p>
+
+    <h2>Tri stanja datotek</h2>
+    <ol>
+        <li>Modified – datoteka je spremenjena</li>
+        <li>Staged – pripravljena za shranjevanje (git add)</li>
+        <li>Committed – trajno shranjena (git commit)</li>
+    </ol>
+
+    <h2>Osnovni ukazi</h2>
+    <table border="1">
+        <tr><th>Ukaz</th><th>Kaj naredi</th></tr>
+        <tr><td>git init</td><td>ustvari repozitorij</td></tr>
+        <tr><td>git add .</td><td>doda spremembe v fazo staged</td></tr>
+        <tr><td>git commit -m "..."</td><td>trajno shrani spremembe</td></tr>
+        <tr><td>git status</td><td>pokaže stanje datotek</td></tr>
+        <tr><td>git log</td><td>pokaže zgodovino commitov</td></tr>
+        <tr><td>git push</td><td>pošlje na GitHub</td></tr>
+        <tr><td>git pull</td><td>prenese z GitHuba</td></tr>
+    </table>
+
+    <h2>Zakaj .gitignore?</h2>
+    <p>V .gitignore zapišemo datoteke, ki jih Git ne sme shraniti,
+       npr. gesla in ključe.</p>
+
+    <p>Avtor: Klemen Ključevšek</p>
+</body>
+</html>
